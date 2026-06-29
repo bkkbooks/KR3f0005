@@ -1,0 +1,94 @@
+canonical_identifier: bkk:krp/KR3f0005/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3f0005/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 原本革象新書
+  date: '2015-08-24 23:09:11.348050'
+  source:
+    repository: kanripo
+    path: KR3f0005
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0005_000-WYG.yaml, hash: 'sha256:d7c247c328804ae2339afc24f43363fa6d4b3c2196f3f711f3dc6c9d28c2ea81'}
+  - {seq: 1, filename: KR3f0005_001-WYG.yaml, hash: 'sha256:7fc0c18f70215809712b230aa5b48ec3161b0d651034680f8dd08dbab54b2545'}
+  - {seq: 2, filename: KR3f0005_002-WYG.yaml, hash: 'sha256:c5cdc1ecb655e0d5a812853e3fbf699c1b32aa09e67b24a492c04f466f866a3e'}
+  - {seq: 3, filename: KR3f0005_003-WYG.yaml, hash: 'sha256:b0877c722adfce812b6c677e8a594c032e1adefa929d307118248a91ce8827f2'}
+  - {seq: 4, filename: KR3f0005_004-WYG.yaml, hash: 'sha256:215bbdca24b687a59bd76ccdfde93fc7e59ff3374b14a5b3ffbe5a6b98e4c38a'}
+  - {seq: 5, filename: KR3f0005_005-WYG.yaml, hash: 'sha256:804aece873d87829a6caf5f0df481232c4c3fd60c5342467776a2893677824b3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0005_000-WYG.markers.yaml, hash: 'sha256:ac6574a27dfac7d84e616c83e610fb2595838ebf321710f49e4b78c6b2c5cc57'}
+  - {seq: 1, role: markers, filename: assets/KR3f0005_001-WYG.markers.yaml, hash: 'sha256:69a1ee9a4bd61943eaaf468781b7822db45cfa04961d183acb11b44087704c6b'}
+  - {seq: 2, role: markers, filename: assets/KR3f0005_002-WYG.markers.yaml, hash: 'sha256:204d713fed1ac1e58e80211f4e39b4cd5f12e81f8770aa1067596be567592c09'}
+  - {seq: 3, role: markers, filename: assets/KR3f0005_003-WYG.markers.yaml, hash: 'sha256:0656cf1ac77a4cc03c8287eb842c9d7854fb761ccd94568abd0e152f46d8c400'}
+  - {seq: 4, role: markers, filename: assets/KR3f0005_004-WYG.markers.yaml, hash: 'sha256:e2a54cd8f0a66e7728c8df70ee25ac6bae2f01c2666f6f84532c44e97e7a1668'}
+  - {seq: 5, role: markers, filename: assets/KR3f0005_005-WYG.markers.yaml, hash: 'sha256:6f97495c6097550eee04770944735db0a505f9a71c884caec391a56734b8b267'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0005_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 1015
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0005_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7027
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3f0005_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 7255
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3f0005_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 6179
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3f0005_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 5777
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3f0005_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 5689
+  label: 卷五
+  type: section
+  level: 1
+hash: sha256:760b4052fb3cd5ddf995fa55a5fb691b456b26428fd6bf0170df5b5466ed48d3
